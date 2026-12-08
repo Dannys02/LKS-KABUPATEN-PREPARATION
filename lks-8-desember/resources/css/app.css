@@ -1,0 +1,9 @@
+@import "bootstrap/dist/css/bootstrap.css";
+
+*::-webkit-scrollbar {
+    display: none;
+}
+th,
+td {
+    white-space: nowrap;
+}
