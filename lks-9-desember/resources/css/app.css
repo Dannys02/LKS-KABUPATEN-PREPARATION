@@ -1,0 +1,24 @@
+@import 'bootstrap/dist/css/bootstrap.css';
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+.modal-custom {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    max-width: 90%;
+}
+
